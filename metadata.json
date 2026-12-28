@@ -1,0 +1,6 @@
+{
+  "name": "Fieldmark",
+  "description": "Discover verified business leads with live web search, enrich company profiles, organize prospects into lists, manage your outreach pipeline, and export clean CSVs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
